@@ -1,0 +1,124 @@
+/*importando a fonte*/
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0%;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+body {
+    background-color: rgb(204, 204, 204);
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+/*tentando deixar alinhado*/
+.cafe-aroma {
+    width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px;
+    font-weight: 700;
+    color: rgb(48, 24, 7);
+}
+nav{
+    transition: all 0.2s ease;
+}
+nav:hover{transform: translateY(-5px);}
+
+/*adicionando a imagem dentro do texto, e colocando o espaçamento*/
+.banner {
+    background-image: url(imagens/BANNER.avif);
+    padding: 100px 40px;
+    width: 1000px;
+    margin: 60px;
+    background-position: center;
+    color: white;
+    font-weight: 200;
+    border-radius: 20px;
+}
+a{
+    text-decoration: none;
+    color: rgb(37, 22, 3);
+}
+
+.nossos-produtos{
+    width: 1140;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-radius: 20px;
+    margin: 70px;
+   
+}
+
+.nossos-produtos img{
+    width: 90%;
+    border-radius: 2px;
+    
+}
+.nossos-produtos div{
+    width: 300px;
+    padding: 50px;
+    background-color: aliceblue;
+    grid-area: auto auto auto;
+    margin-bottom: 10px;
+    
+}
+.nossos-produtos button{
+    padding: 10px;
+    width: 100px;
+    background-color: rgb(75, 41, 7);
+    color: aliceblue;
+    border-radius: 10px;
+}
+.produto-01{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-01:hover{
+    transform: translateY(-5px);
+}
+.produto-02{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-02:hover{
+    transform: translateY(-5px);
+}
+.produto-03{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-03:hover{
+    transform: translateY(-5px);
+}
+.produto-04{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-04:hover{
+    transform: translateY(-5px);
+}
+.produto-05{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-05:hover{
+    transform: translateY(-5px);
+}
+.produto-06{
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+.produto-06:hover{
+    transform: translateY(-5px);
+}
+footer{
+    text-align: center;
+    background-color: beige;
+    padding: 30px;
+    font-weight: 400;
+}
